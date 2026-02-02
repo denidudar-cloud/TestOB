@@ -1,0 +1,15 @@
+.menu__links-label .link, .menu__links-label .span {
+    line-height: 19px !important;
+    margin-right: 5px !important;
+}
+
+@media (max-width: 767.98px) {
+    .menu__links-group .expand-section__content {
+        overflow: auto !important;
+    }
+}
+@media (min-width: 768px) {
+.home-banner__link {
+    font-size: 110px !important;
+    }
+}
